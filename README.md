@@ -10,4 +10,4 @@ I'm a BSIT student learning and building projects with HTML, CSS, JavaScript, an
 - Currently learning: [React, Node.js, or Back End APIs]
 
 ## Connect with Me
-- Email: (ellaovido@gmail.com)
+- Email: ellaovido@gmail.com
