@@ -1,16 +1,13 @@
-## Hi there 👋
+## Hi, I'm Mariella H. Ovido👋
 
-<!--
-**gryd-ella/gryd-ella** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a BSIT student learning and building projects with HTML, CSS, JavaScript, and Python.
 
-Here are some ideas to get you started:
+## Certifications
+- [freeCodeCamp Responsive Web Design Certificate](https://www.freecodecamp.org/certification/mariellaovido/responsive-web-design)
+- [freeCodeCamp JavaScript Algorithms and Data Structures Certificate](https://www.freecodecamp.org/certification/mariellaovido/javascript-algorithms-and-data-structures)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm Working On
+- Currently learning: [React, Node.js, or Back End APIs]
+
+## Connect with Me
+- Email: (ellaovido@gmail.com)
