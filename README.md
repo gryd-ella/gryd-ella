@@ -7,7 +7,7 @@ I'm a BSIT student learning and building projects with HTML, CSS, JavaScript, an
 - [freeCodeCamp JavaScript Algorithms and Data Structures Certificate](https://www.freecodecamp.org/certification/mariellaovido/javascript-algorithms-and-data-structures)
 
 ## What I'm Working On
-- Currently learning: [React, Node.js, or Back End APIs]
+- Currently learning: [React, Node.js, Python, and PHP]
 
 ## Connect with Me
 - Email: ellaovido@gmail.com
